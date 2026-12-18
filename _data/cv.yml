@@ -255,6 +255,9 @@ cv:
         url: https://doi.org/10.1016/j.plasmid.2022.102617
         summary: "Plasmid 119-120:102617 (2022)"
 
+    Peer Review:
+      - bullet: "Reviewer for _Journal of Medical Microbiology_ (Microbiology Society), 2026"
+
     Skills:
       - name: Lab Skills
         icon: fa-solid fa-flask
